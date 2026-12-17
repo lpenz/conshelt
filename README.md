@@ -22,11 +22,11 @@ use. For example:
 
 ```elisp
 (global-set-key (kbd "<C-C> e b") 'conshelt-sh)
-(global-set-key (kbd "<C-C> e e") 'conshelt-projectile-sh)
+(global-set-key (kbd "<C-C> e p") 'conshelt-projectile-sh)
 (global-set-key (kbd "<C-C> e f") 'conshelt-projectile-find-grep)
 (global-set-key (kbd "<C-C> e s") 'conshelt-projectile-rg)
 (global-set-key (kbd "<C-C> e g") 'conshelt-projectile-grep)
-(global-set-key (kbd "<C-C> e b") 'conshelt-projectile-gnuglobal)
+(global-set-key (kbd "<C-C> e G") 'conshelt-projectile-gnuglobal)
 (global-set-key (kbd "<C-C> e i") 'conshelt-projectile-idutils-gid)
 ```
 
@@ -42,7 +42,7 @@ as Vertico/Consult completions for file names and line numbers (if
 possible).
 
 Be aware that several partial commands will be executed while you
-type, which might get "interesting" if your command has side-effects.
+type, which might get “interesting” if your command has side-effects.
 For instance, if the command requires you to type the name of a file
 that is created, files with partial names can end up being created.
 
